@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# The kid's weights are not source code. Snapshots keep manifests;
+# commit weights only if you really mean it (git-lfs is a good idea).
+hatchery/weights/*
+!hatchery/weights/.gitkeep
+hatchery/sleep/*/weights.npz
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini

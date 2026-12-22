@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slm-hatchery"
+version = "0.0.1"
+description = "Raise your own small language model: a thin net, raw sleep hooks, and bedtime snapshots."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Unlicense"
+license-files = ["LICENSE"]
+dependencies = ["numpy>=1.24"]
+
+[project.scripts]
+slm = "slm_hatchery.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["slm_hatchery*"]

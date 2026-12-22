@@ -1,0 +1,6 @@
+{
+  "context": 128,
+  "d_model": 64,
+  "hidden": 128,
+  "seed": 7
+}
